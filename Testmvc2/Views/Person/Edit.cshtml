@@ -1,0 +1,21 @@
+﻿
+@model Testmvc2.Models.Person
+<h1> edit </h1>
+<form method="post" action="/Person/Edit">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+
+    <label> first name</label><br />
+    <input type="text" name="Firstname" value="@Model.FirstName" /><br />
+
+    <label> last name</label><br />
+    <input type="text" name="Lastname" value="@Model.LastName" /><br />
+    <input type="submit" value="Save" />
+
+
+
+</form>
+<p>
+    @Html.ActionLink("Back","Index")
+</p>
+

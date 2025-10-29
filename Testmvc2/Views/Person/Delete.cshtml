@@ -1,0 +1,10 @@
+﻿@model Testmvc2.Models.Person
+<h1>Delete</h1>
+<p>sure?</p>
+<p>@Model.FirstName @Model.LastName</p>
+<form method="post" action="/Person/DeleteDo/@Model.Id">
+    <input type="submit" value="Yes" />
+</form>
+<p>
+    @Html.ActionLink("No","Index")
+</p>

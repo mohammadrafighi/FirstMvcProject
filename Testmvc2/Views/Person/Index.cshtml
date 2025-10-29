@@ -1,0 +1,31 @@
+﻿@model List<Testmvc2.Models.Person>
+<h1>list of persons</h1>
+
+<p>
+    @Html.ActionLink("Add", "Create")
+</p>
+
+<table border="1" cellpadding="5">
+    <tr>
+        <th> id</th>
+        <th> firstname</th>
+        <th> lastname</th>
+        <th> action</th>
+
+    </tr>
+    @foreach (var person in Model)
+    {
+        <tr>
+            <td>@person.Id</td>
+            <td>@person.FirstName</td>
+            <td>@person.LastName</td>
+            <td>
+                @Html.ActionLink("edit", "Edit", new { id = person.Id })|
+                @Html.ActionLink("delete", "Delete", new { id = person.Id })
+            </td>
+        </tr>
+    }
+
+</table>
+
+
